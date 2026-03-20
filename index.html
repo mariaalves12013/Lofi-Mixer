@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lofi Focus Mixer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lofi Study Beats</h1>
+        <p>Crie seu ambiente perfeito para focar</p>
+
+        <div class="mixer-grid">
+            <div class="sound-card" data-sound="rain">
+                <div class="icon">🌧️</div>
+                <span>Chuva</span>
+                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0">
+                <audio id="audio-rain" loop src="https://www.soundjay.com/nature/rain-07.mp3"></audio>
+            </div>
+
+            <div class="sound-card" data-sound="cafe">
+                <div class="icon">☕</div>
+                <span>Cafeteria</span>
+                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0">
+                <audio id="audio-cafe" loop src="https://www.soundjay.com/misc/sounds/coffee-shop-1.mp3"></audio>
+            </div>
+
+            <div class="sound-card" data-sound="fire">
+                <div class="icon">🔥</div>
+                <span>Lareira</span>
+                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0">
+                <audio id="audio-fire" loop src="https://www.soundjay.com/nature/sounds/fire-1.mp3"></audio>
+            </div>
+
+            <div class="sound-card" data-sound="wind">
+                <div class="icon">🍃</div>
+                <span>Vento</span>
+                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0">
+                <audio id="audio-wind" loop src="https://www.soundjay.com/nature/sounds/wind-01.mp3"></audio>
+            </div>
+        </div>
+
+        <button id="save-btn">Salvar Meu Mix</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
